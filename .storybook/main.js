@@ -10,4 +10,7 @@ module.exports = {
   ],
   framework: "@storybook/react",
   staticDirs: ["../pkg/public"],
+  features: {
+    buildStoriesJson: true,
+  },
 };

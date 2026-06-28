@@ -1,0 +1,30 @@
+{
+  "projectId": "ee30fa69-a75c-4edd-bc14-26d7fe76d71b",
+  "pkg": "@jambonz/ui-kit",
+  "shape": "storybook",
+  "buildCmd": "npm run build",
+  "storybookConfigDir": ".storybook",
+  "storybookStatic": ".design-sync/sb-reference",
+  "cssEntry": "public/css/styles.ds.css",
+  "readmeHeader": ".design-sync/conventions.md",
+  "libOverrides": {
+    "dts.mjs": "relax isComponentName for terse component names H1-H6/MS/MXS (stock heuristic treats all-caps/-digit names as constants)"
+  },
+  "overrides": {
+    "Button": {
+      "cardMode": "column"
+    }
+  },
+  "titleMap": {
+    "Heading1": "H1",
+    "Heading2": "H2",
+    "Heading3": "H3",
+    "Heading4": "H4",
+    "Heading5": "H5",
+    "Heading6": "H6",
+    "Meta": "M",
+    "MetaSmall": "MS",
+    "MetaXtraSmall": "MXS",
+    "Paragraph": "P"
+  }
+}
